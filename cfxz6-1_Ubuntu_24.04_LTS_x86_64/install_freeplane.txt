@@ -1,0 +1,2 @@
+download from https://sourceforge.net/projects/freeplane/files/freeplane%20stable/
+unzip freeplane-bin-1.12.9.zip
