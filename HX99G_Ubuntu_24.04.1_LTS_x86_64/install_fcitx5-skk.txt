@@ -3,3 +3,8 @@ sudo apt install fcitx5 fcitx5-skk fcitx5-config-qt \
      fcitx5-frontend-gtk4 fcitx5-frontend-gtk3 fcitx5-frontend-qt5 \
      skktools
 im-config -n fcitx5
+mkdir -p ~/.config/environments.d
+mkdir ~/.config/autostart
+echo "XMODIFIERS=@im=fcitx" > ~/.config/environments.d/im.conf
+ln -s /usr/share/applications/org.fcitx.Fcitx5.desktop ~/.config/autostart/org.fcitx.Fcitx5.desktop
+# relogin
